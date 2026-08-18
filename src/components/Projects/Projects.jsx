@@ -5,6 +5,16 @@ import {
 } from "react-icons/fa";
 
 const projects = [
+
+  {
+    title: "Task Management Application",
+    image: "/projects/portfolio.png",
+    url: "http://shravani-task-management-app.s3-website-us-east-1.amazonaws.com/",
+    description:
+      "A full-stack Task Management System with React frontend, Django REST API backend, MongoDB, and AWS deployment for secure task and user management.",
+    tech: ["JavaScript", "React", "Python", "MongoDB","DJango","Docker","AWS"],
+   
+  },
   {
     title: "AI Voice Assistant",
     image: "/projects/voiceassistant.jpg",
@@ -23,14 +33,7 @@ const projects = [
     
   },
 
-  {
-    title: "React Project",
-    image: "/projects/mern.png",
-    description:
-      "React application with attractive user interface and animations",
-    tech: ["React", "HTML", "CSS"],
-   
-  },
+  
 ];
 
 const Projects = () => {
@@ -115,9 +118,22 @@ const Projects = () => {
                     >
                       {item}
                     </span>
+
+                    
                   ))}
 
                 </div>
+                {project.title === "Task Management Application" && (
+  <a
+    href={project.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-block mt-5 px-4 py-2 rounded-lg bg-blue-500 text-white text-sm font-semibold hover:bg-blue-600 transition"
+  >
+    View Website ↗
+  </a>
+)}
+
 
                 
 

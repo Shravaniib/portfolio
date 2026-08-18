@@ -5,22 +5,12 @@ const designs = [
     title: "Magazine Design",
     image: "/designs/magzine.png",
   },
-  {
-    title: "Logo Design",
-    image: "/designs/logo.png",
-  },
-  {
-    title: "Birthday Poster",
-    image: "/designs/birthday.png",
-  },
+  
   {
     title: "Biryani Advertisement",
     image: "/designs/biryani.jpeg",
   },
-  {
-    title: "Instagram Carousel",
-    image: "/designs/carousel.jpeg",
-  },
+  
   {
     title: "UI/UX Design",
     image: "/designs/uiux.png",
